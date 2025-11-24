@@ -7,7 +7,7 @@ import (
 	"path/filepath"
 	"strings"
 
-	"github.com/vertikon/mcp-hulk/pkg/logger"
+	"github.com/vertikon/mcp-reverse-hub/pkg/logger"
 	"go.uber.org/zap"
 	"gopkg.in/yaml.v3"
 )
